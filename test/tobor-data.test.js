@@ -11,6 +11,36 @@ test('the bundled source assets are byte-for-byte the original Insel der Ruinen 
   assert.equal(sha256('rooms.json'), 'C5EC84B959AD559EAA95069EBB0BDC69D75E6949A3474221B1CCBFE4E4B5C801');
   assert.equal(sha256('translation.json'), '64DF9B5A98989134A33ACF51F7ED746C4DF06E5A2FF9B54AFB7A6B87311837EE');
   assert.equal(sha256('tileset.png'), '8FB4A7A460EFF73F51961A90D19937165E729E76154FF946FE412A75E9740621');
+  assert.equal(sha256('tileset-original.png'), '8FB4A7A460EFF73F51961A90D19937165E729E76154FF946FE412A75E9740621');
+});
+
+test('the web edition uses a geometry-compatible 2x HD tileset', () => {
+  const manifest = JSON.parse(readFileSync(new URL('game.json', gameRoot), 'utf8'));
+  const png = readFileSync(new URL(manifest.files.tileset, gameRoot));
+  const ground = readFileSync(new URL(manifest.presentation.groundTexture, gameRoot));
+  const cave = readFileSync(new URL(manifest.presentation.caveTexture, gameRoot));
+  const hero = readFileSync(new URL(manifest.presentation.heroSheet, gameRoot));
+  const creatures = readFileSync(new URL(manifest.presentation.creatureSheet, gameRoot));
+
+  assert.equal(manifest.files.tileset, 'tileset-robot3-v6.png');
+  assert.equal(manifest.presentation.classicPlayerAnimation, false);
+  assert.equal(manifest.presentation.atlasScale, 2);
+  assert.equal(manifest.presentation.renderScale, 2);
+  assert.equal(manifest.presentation.heroSheet, '../../assets/rokor-walk-maritime-v3.png');
+  assert.equal(png.toString('ascii', 1, 4), 'PNG');
+  assert.equal(png.readUInt32BE(16), 512);
+  assert.equal(png.readUInt32BE(20), 1024);
+  for (const texture of [ground, cave]) {
+    assert.equal(texture.toString('ascii', 1, 4), 'PNG');
+    assert.equal(texture.readUInt32BE(16), 128);
+    assert.equal(texture.readUInt32BE(20), 128);
+  }
+  assert.equal(hero.toString('ascii', 1, 4), 'PNG');
+  assert.equal(hero.readUInt32BE(16), 256);
+  assert.equal(hero.readUInt32BE(20), 128);
+  assert.equal(creatures.toString('ascii', 1, 4), 'PNG');
+  assert.equal(creatures.readUInt32BE(16), 512);
+  assert.equal(creatures.readUInt32BE(20), 128);
 });
 
 test('the exact Insel der Ruinen episode data is bundled without reducing the world', () => {

@@ -102,6 +102,52 @@ test('walking onto a sling consumes one shot and leaves the sling in the room', 
   assert.equal(engine.roomObjects().filter((entry) => entry.id === 'OBJ_BULLET').length, 1);
 });
 
+test('collecting a notice immediately opens its original episode text', () => {
+  const notice = object('OBJ_NOTICE', 3, 2, { flag: 2 });
+  const game = fakeGame([notice]);
+  const text = 'Tagebuch vom 21. Juli:\n\nAm Horizont zieht ein Sturm auf.';
+  game.text = (key, fallback) => key === 'TXT_NOTICE_ROOM_000_NR_2' ? text : fallback ?? key;
+  const events = [];
+  const engine = new ToborEngine(game, (event) => events.push(event));
+  engine.newGame();
+  events.length = 0;
+
+  engine.pressDirection('right');
+  engine.update(ENTER_CELL_SECONDS);
+
+  const message = events.find((event) => event.type === 'message');
+  assert.equal(message?.title, 'Tagebuch gefunden');
+  assert.equal(message?.text, text);
+  assert.equal(events.some((event) => event.type === 'sound' && event.name === 'pickup-misc'), true);
+  assert.equal(engine.roomObjects().some((entry) => entry.id === 'OBJ_NOTICE'), false);
+});
+
+test('notice translation typos and missing source texts receive readable fallbacks', () => {
+  const aliasNotice = object('OBJ_NOTICE', 3, 2, { flag: 1 });
+  const aliasGame = fakeGame([aliasNotice]);
+  aliasGame.text = (key, fallback) => key === 'TXT_NOTICE_ROOM_981_NR_1'
+    ? 'Quest #5: Vertreibe die Banditen.'
+    : fallback ?? key;
+  const aliasEvents = [];
+  const aliasEngine = new ToborEngine(aliasGame, (event) => aliasEvents.push(event));
+  aliasEngine.newGame();
+  aliasEngine.currentRoom.id = 'ROOM_891';
+  aliasEvents.length = 0;
+  aliasEngine.pressDirection('right');
+  aliasEngine.update(ENTER_CELL_SECONDS);
+  assert.equal(aliasEvents.find((event) => event.type === 'message')?.text, 'Quest #5: Vertreibe die Banditen.');
+
+  const fallbackNotice = object('OBJ_NOTICE', 3, 2, { flag: 0 });
+  const fallbackEvents = [];
+  const fallbackEngine = new ToborEngine(fakeGame([fallbackNotice]), (event) => fallbackEvents.push(event));
+  fallbackEngine.newGame();
+  fallbackEngine.currentRoom.id = 'ROOM_072';
+  fallbackEvents.length = 0;
+  fallbackEngine.pressDirection('right');
+  fallbackEngine.update(ENTER_CELL_SECONDS);
+  assert.match(fallbackEvents.find((event) => event.type === 'message')?.text ?? '', /Küstenpfad/);
+});
+
 test('a target hit by a bullet switches matching electric objects', () => {
   const target = object('OBJ_TARGET', 3, 2, { flag: 4 });
   const door = object('OBJ_ELECTRIC_DOOR_0', 5, 5, { flag: 4 });

@@ -35,6 +35,16 @@ Touch-Steuerung und grundlegende Gamepad-Eingaben sind ebenfalls eingebaut. Der 
 
 Die Episodendaten liegen unter `public/games/insel-der-ruinen`. Die Tobor-Audiodateien liegen unter `public/audio`. Grundlage ist das Open-Source-Projekt [Fausti/Tobor](https://github.com/Fausti/Tobor); ergänzende Hinweise zu den Episodenautoren stehen in `public/games/insel-der-ruinen/Credits.txt`.
 
+## HD-Grafik
+
+Das Spiel verwendet standardmäßig `tileset-hd.png`. Seine Anordnung und Transparenz stammen weiterhin aus dem originalen Tobor-Atlas; Farben, Materialdetails und Lichtwerte werden aus `artwork/tobor-hd-material-reference.png` abgeleitet. `tileset-original.png` ist die unveränderte Sicherung, `tileset-hd-classic.png` die frühere reine 2x-Vergrößerung.
+
+Nach Änderungen an der Materialvorlage werden Atlas sowie Außen- und Höhlenboden unter Windows neu erzeugt mit:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-tobor-hd-tileset.ps1
+```
+
 ## Deployment auf einem Webhosting
 
 Das Deployment sieht also so aus:

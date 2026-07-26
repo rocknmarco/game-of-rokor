@@ -80,14 +80,30 @@ export async function loadToborGame(manifestUrl = '/games/insel-der-ruinen/game.
     ? resolveAsset(manifestUrl, manifest.files.baseTranslations)
     : null;
   const tilesetUrl = resolveAsset(manifestUrl, manifest.files.tileset);
+  const groundTextureUrl = manifest.presentation?.groundTexture
+    ? resolveAsset(manifestUrl, manifest.presentation.groundTexture)
+    : null;
+  const caveTextureUrl = manifest.presentation?.caveTexture
+    ? resolveAsset(manifestUrl, manifest.presentation.caveTexture)
+    : null;
+  const heroSheetUrl = manifest.presentation?.heroSheet
+    ? resolveAsset(manifestUrl, manifest.presentation.heroSheet)
+    : null;
+  const creatureSheetUrl = manifest.presentation?.creatureSheet
+    ? resolveAsset(manifestUrl, manifest.presentation.creatureSheet)
+    : null;
 
   onProgress?.('Räume werden gelesen …', 0.18);
-  const [rawWorld, rawTranslations, rawBaseTranslations, tileset, style] = await Promise.all([
+  const [rawWorld, rawTranslations, rawBaseTranslations, tileset, style, groundTexture, caveTexture, heroSheet, creatureSheet] = await Promise.all([
     fetchJson(roomsUrl, 'rooms.json'),
     fetchJson(translationsUrl, 'translation.json'),
     baseTranslationsUrl ? fetchJson(baseTranslationsUrl, 'Tobor-Basisübersetzung') : {},
     loadImage(tilesetUrl),
     loadStyleAssets(manifestUrl, manifest.presentation?.styleAssets),
+    groundTextureUrl ? loadImage(groundTextureUrl) : null,
+    caveTextureUrl ? loadImage(caveTextureUrl) : null,
+    heroSheetUrl ? loadImage(heroSheetUrl) : null,
+    creatureSheetUrl ? loadImage(creatureSheetUrl) : null,
   ]);
 
   const rooms = new Map();
@@ -119,8 +135,21 @@ export async function loadToborGame(manifestUrl = '/games/insel-der-ruinen/game.
     roomsByCoordinate,
     translations,
     tileset,
+    groundTexture,
+    caveTexture,
+    heroSheet,
+    creatureSheet,
     style,
-    assets: { roomsUrl, translationsUrl, baseTranslationsUrl, tilesetUrl },
+    assets: {
+      roomsUrl,
+      translationsUrl,
+      baseTranslationsUrl,
+      tilesetUrl,
+      groundTextureUrl,
+      caveTextureUrl,
+      heroSheetUrl,
+      creatureSheetUrl,
+    },
     text,
     roomAt(x, y, z) {
       return roomsByCoordinate.get(`${x},${y},${z}`) ?? null;

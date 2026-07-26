@@ -136,7 +136,7 @@ canvas { display: block; width: 100%; height: auto; aspect-ratio: 40 / 21; image
   background: #fff;
   box-shadow: 0 8px 30px rgba(0,0,0,.45);
 }
-canvas { width: 100%; height: auto; aspect-ratio: 640 / 348; image-rendering: pixelated; image-rendering: crisp-edges; }
+canvas { width: 100%; height: auto; aspect-ratio: 640 / 348; image-rendering: auto; }
 .inspect-cursor { width: 2.5%; height: 3.448275862%; border-width: 1px; border-radius: 0; transition: none; }
 .room-banner { top: 22px; }
 

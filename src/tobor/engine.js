@@ -114,6 +114,20 @@ const PICKUP_POINTS = {
   OBJ_TREE: 100,
 };
 
+// Two quest texts carry a room-number typo in the original episode translation.
+const NOTICE_KEY_ALIASES = {
+  TXT_NOTICE_ROOM_891_NR_1: 'TXT_NOTICE_ROOM_981_NR_1',
+  TXT_NOTICE_ROOM_891_NR_2: 'TXT_NOTICE_ROOM_981_NR_2',
+};
+
+// Two placed notes have no matching source text. They still deserve a useful
+// discovery instead of silently disappearing when Charlie walks over them.
+const NOTICE_FALLBACKS = {
+  'ROOM_072:0': 'Zwischen Fels und Brandung liegt mehr verborgen, als der Sand zeigt. Suche dort, wo der Küstenpfad endet.',
+  'ROOM_366:-1': 'Die Reichtümer der Alten blenden. Doch wer alles an sich nimmt, sollte sich zuvor einen sicheren Rückweg offenhalten.',
+};
+const DEFAULT_NOTICE_FALLBACK = 'Die Schrift ist stark verwittert. Lesbar bleibt nur: „Achte auf unscheinbare Wege – die Insel verbirgt mehr, als sie zeigt.“';
+
 const deepClone = (value) => structuredClone(value);
 const cellKey = (x, y) => `${x},${y}`;
 
@@ -1359,9 +1373,6 @@ export class ToborEngine {
         return;
       }
       if (object.id.startsWith('OBJ_GOAL_')) this.checkWinCondition();
-      if (object.id === 'OBJ_NOTICE' && object.flag !== -1) {
-        this.showMessage(`TXT_${this.currentRoom.id}_NOTICE_NR_${object.flag}`);
-      }
       if (object.id === 'OBJ_NPC' || object.id === 'OBJ_DEALER') this.interactWithNpc(object);
       if (object.id === 'OBJ_GROUND_NEST') {
         this.spawnObject('OBJ_ROBOT', object.x, object.y, { justSpawned: true });
@@ -1522,7 +1533,8 @@ export class ToborEngine {
         });
       }
     } else if (id === 'OBJ_NOTICE') {
-      // Notes are consumed and displayed by onEnterCell.
+      this.emit('sound', { name: 'pickup-misc', volume: 0.36 });
+      this.showNotice(object);
     } else if (id === 'OBJ_PLATIN') {
       // Platin is a score/collection object without inventory entry in Tobor.
     } else if (id === 'OBJ_DOPPELGANGER_ITEM') {
@@ -1861,6 +1873,24 @@ export class ToborEngine {
     if (!value || value === key) return;
     this.clearInput();
     this.emit('message', { title: this.game.roomName(this.currentRoom), text: value });
+  }
+
+  showNotice(object) {
+    const key = `TXT_NOTICE_${this.currentRoom.id}_NR_${object.flag}`;
+    const alias = NOTICE_KEY_ALIASES[key];
+    let value = this.text(key, '');
+    if ((!value || value === key) && alias) value = this.text(alias, '');
+    if (!value || value === key || value === alias) {
+      value = NOTICE_FALLBACKS[`${this.currentRoom.id}:${object.flag}`] ?? DEFAULT_NOTICE_FALLBACK;
+    }
+
+    const firstLine = value.split('\n')[0];
+    const title = /quest|auftrag/i.test(firstLine) ? 'Neuer Auftrag'
+      : /tagebuch/i.test(firstLine) ? 'Tagebuch gefunden'
+        : /bericht/i.test(firstLine) ? 'Bericht gefunden'
+          : 'Gefundene Notiz';
+    this.clearInput();
+    this.emit('message', { title, text: value });
   }
 
   canDropAt(x, y) {

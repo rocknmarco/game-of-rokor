@@ -9,7 +9,7 @@
     "rooms": "rooms.json",
     "translations": "translation.json",
     "baseTranslations": "../tobor-base-translation.json",
-    "tileset": "tileset.png"
+    "tileset": "tileset-robot3-v6.png"
   },
   "grid": {
     "roomWidth": 40,
@@ -20,6 +20,24 @@
   "presentation": {
     "locale": "de",
     "theme": "original-tobor",
+    "atlasScale": 2,
+    "renderScale": 2,
+    "groundTexture": "ground-robot3-v6.png",
+    "caveTexture": "cave-robot3-v6.png",
+    "heroSheet": "../../assets/rokor-walk-maritime-v3.png",
+    "classicPlayerAnimation": false,
+    "creatureSheet": "creatures-hd.png",
+    "styleAssets": {
+      "objects": "../../assets/tileset.png",
+      "objectsMap": "../../assets/tileset.json",
+      "landscape": "../../assets/landscape-atlas-light.png",
+      "landscapeMap": "../../assets/landscape-atlas.json",
+      "textures": "../../assets/terrain-textures-maritime.png",
+      "stoneTexture": "../../assets/stone-texture-maritime-v2.png",
+      "waterTexture": "../../assets/water-texture-maritime-v2.png",
+      "player": "../../assets/rokor-walk.png",
+      "playerMap": "../../assets/rokor-walk.json"
+    },
     "titleImage": "/assets/light-archive-hero.png"
   }
 }
