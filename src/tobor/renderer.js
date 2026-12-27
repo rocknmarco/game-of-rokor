@@ -132,12 +132,12 @@ export class ToborRenderer {
 
   drawGround(context, engine) {
     const underground = engine.currentRoom.darkness > 0;
-    context.fillStyle = underground ? '#4b4c47' : '#fff0c2';
+    context.fillStyle = underground ? '#4b4c47' : '#fff7dc';
     context.fillRect(0, STATUS_HEIGHT, WORLD_WIDTH, WORLD_HEIGHT);
     const pattern = underground ? this.cavePattern : this.groundPattern;
     if (pattern) {
       context.save();
-      context.globalAlpha = underground ? 0.38 : 0.12;
+      context.globalAlpha = underground ? 0.38 : 0.09;
       context.fillStyle = pattern;
       context.fillRect(0, STATUS_HEIGHT, WORLD_WIDTH, WORLD_HEIGHT);
       context.restore();
@@ -569,7 +569,12 @@ export class ToborRenderer {
       return;
     }
 
-    this.drawSprite(context, spriteFor(object.id), object.renderX ?? object.x, object.renderY ?? object.y);
+    this.drawSprite(
+      context,
+      spriteFor(object.id),
+      object.renderX ?? object.x,
+      object.renderY ?? object.y,
+    );
   }
 
   drawRobot(context, object) {

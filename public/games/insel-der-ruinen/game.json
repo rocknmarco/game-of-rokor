@@ -9,7 +9,7 @@
     "rooms": "rooms.json",
     "translations": "translation.json",
     "baseTranslations": "../tobor-base-translation.json",
-    "tileset": "tileset-robot3-v6.png"
+    "tileset": "tileset-hd.png"
   },
   "grid": {
     "roomWidth": 40,
@@ -22,9 +22,9 @@
     "theme": "original-tobor",
     "atlasScale": 2,
     "renderScale": 2,
-    "groundTexture": "ground-robot3-v6.png",
-    "caveTexture": "cave-robot3-v6.png",
-    "heroSheet": "../../assets/rokor-walk-maritime-v3.png",
+    "groundTexture": "ground-hd.png",
+    "caveTexture": "cave-hd.png",
+    "heroSheet": "../../assets/rokor-walk-summer-v4.png",
     "classicPlayerAnimation": false,
     "creatureSheet": "creatures-hd.png",
     "styleAssets": {

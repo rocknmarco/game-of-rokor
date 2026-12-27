@@ -22,11 +22,11 @@ test('the web edition uses a geometry-compatible 2x HD tileset', () => {
   const hero = readFileSync(new URL(manifest.presentation.heroSheet, gameRoot));
   const creatures = readFileSync(new URL(manifest.presentation.creatureSheet, gameRoot));
 
-  assert.equal(manifest.files.tileset, 'tileset-robot3-v6.png');
+  assert.equal(manifest.files.tileset, 'tileset-hd.png');
   assert.equal(manifest.presentation.classicPlayerAnimation, false);
   assert.equal(manifest.presentation.atlasScale, 2);
   assert.equal(manifest.presentation.renderScale, 2);
-  assert.equal(manifest.presentation.heroSheet, '../../assets/rokor-walk-maritime-v3.png');
+  assert.equal(manifest.presentation.heroSheet, '../../assets/rokor-walk-summer-v4.png');
   assert.equal(png.toString('ascii', 1, 4), 'PNG');
   assert.equal(png.readUInt32BE(16), 512);
   assert.equal(png.readUInt32BE(20), 1024);
@@ -41,6 +41,17 @@ test('the web edition uses a geometry-compatible 2x HD tileset', () => {
   assert.equal(creatures.toString('ascii', 1, 4), 'PNG');
   assert.equal(creatures.readUInt32BE(16), 512);
   assert.equal(creatures.readUInt32BE(20), 128);
+});
+
+test('terrain remains an original-style set of independent matching tiles', () => {
+  const manifest = JSON.parse(readFileSync(new URL('game.json', gameRoot), 'utf8'));
+  const renderer = readFileSync(new URL('../src/tobor/renderer.js', import.meta.url), 'utf8');
+  const generator = readFileSync(new URL('../scripts/build-tobor-hd-tileset.ps1', import.meta.url), 'utf8');
+
+  assert.equal(manifest.presentation.styleAssets.worldMaterials, undefined);
+  assert.doesNotMatch(renderer, /drawWorldMaterial|worldMaterials|terrainMaskCanvas/);
+  assert.match(generator, /SampleTileMaterial/);
+  assert.match(generator, /strict shared borders, expressive independent centres/);
 });
 
 test('the exact Insel der Ruinen episode data is bundled without reducing the world', () => {

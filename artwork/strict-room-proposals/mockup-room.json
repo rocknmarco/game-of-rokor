@@ -1,0 +1,4627 @@
+{
+  "schemaVersion": 1,
+  "description": "Strict 40x28 visual reference room. Every visible non-base element is an explicit Tobor object.",
+  "room": {
+    "id": "ROOM_9000",
+    "x": 0,
+    "y": 0,
+    "z": 2,
+    "darkness": 0,
+    "music": "",
+    "data": [
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 0,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 1,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 2,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 3,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 4,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 5,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 6,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 7,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 8,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 9,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 10,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 11,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 12,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 13,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 14,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 15,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 16,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 17,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 22,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 23,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 24,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 25,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 26,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 27,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 28,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 29,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 30,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 31,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 32,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 33,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 34,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 35,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 36,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 37,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 38,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 39,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 0,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 1,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 2,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 3,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 4,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 5,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 6,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 7,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 8,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 9,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 10,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 11,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 12,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 13,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 14,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 15,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 16,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 17,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 22,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 23,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 24,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 25,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 26,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 27,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 28,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 29,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 30,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 31,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 32,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 33,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 34,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 35,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 36,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 37,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 38,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 39,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 0,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 1,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 2,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 3,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 4,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 5,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 6,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 7,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 8,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 9,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 10,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 11,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 12,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 13,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 14,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 15,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 16,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 17,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 22,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 23,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 24,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 25,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 26,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 27,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 28,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 29,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 30,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 31,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 32,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 33,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 34,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 35,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 36,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 37,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 38,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 39,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 0,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 1,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 2,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 3,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 4,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 5,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 6,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 7,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 8,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 9,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 10,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 11,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 12,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 13,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 14,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 15,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 16,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 17,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 22,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 23,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 24,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 25,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 26,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 27,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 28,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 29,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 30,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 31,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 32,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 33,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 34,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 35,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 36,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 37,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 38,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 39,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 0,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 1,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 2,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 3,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 4,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 5,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 6,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 7,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 8,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 9,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 10,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 11,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 12,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 13,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 14,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 15,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 16,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 17,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 22,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 23,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 24,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 25,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 26,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 27,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 28,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 29,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 30,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 31,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 32,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 33,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 34,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 35,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 36,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 37,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 38,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 39,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 0,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 1,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 2,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 3,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 4,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 5,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 6,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 7,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 8,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 9,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 10,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 11,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 12,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 13,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 14,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 15,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 16,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 17,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 22,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 23,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 24,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 25,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 26,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 27,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 28,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 29,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 30,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 31,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 32,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 33,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 34,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 35,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 36,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_6",
+        "x": 37,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_0",
+        "x": 38,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_5",
+        "x": 39,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 19,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 20,
+        "y": 0,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 19,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 20,
+        "y": 1,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 19,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 20,
+        "y": 2,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 19,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 20,
+        "y": 3,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 19,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 20,
+        "y": 4,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 19,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WOOD_PATH",
+        "x": 20,
+        "y": 5,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 6,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 6,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 7,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 7,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 17,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 17,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 19,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 19,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 20,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 20,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 21,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 21,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 22,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 22,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 7,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 7,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 8,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 8,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 9,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 9,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 10,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 10,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 11,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 11,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 12,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 12,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 13,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 13,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 14,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 14,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 15,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 15,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 16,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 16,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 17,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 17,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 18,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 18,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 19,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 20,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 21,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 21,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 22,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 22,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 23,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 23,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 24,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 24,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 25,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 25,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 26,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 26,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 27,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 27,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 28,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 28,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 29,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 29,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 30,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 30,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 31,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 31,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 32,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_PATH",
+        "x": 32,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 0,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 1,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 2,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 3,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 4,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 5,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 6,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 7,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 8,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 9,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 10,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 11,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 12,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 13,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 14,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 15,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 16,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 17,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 18,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 19,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 20,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 21,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 22,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 23,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 24,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 25,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 26,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 27,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 28,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 29,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 30,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 31,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 32,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 33,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 34,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 35,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 36,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 37,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 38,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_SHALLOW",
+        "x": 39,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 0,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 1,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 2,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 3,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 4,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 5,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 6,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 7,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 8,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 9,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 10,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 11,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 12,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 13,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 14,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 15,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 16,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 17,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 18,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 19,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 20,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 21,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 22,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 23,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 24,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 25,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 26,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 27,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 28,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 29,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 30,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 31,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 32,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 33,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 34,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 35,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 36,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 37,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 38,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 39,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 0,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 1,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 2,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 3,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 4,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 5,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 6,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 7,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 8,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 9,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 10,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 11,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 12,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 13,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 14,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 15,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 16,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 17,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 18,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 19,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 20,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 21,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 22,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 23,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 24,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 25,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 26,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 27,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 28,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 29,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 30,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 31,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 32,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 33,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 34,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 35,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 36,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 37,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 38,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 39,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 0,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 1,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 2,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 3,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 4,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 5,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 6,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 7,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 8,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 9,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 10,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 11,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 12,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 13,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 14,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 15,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 16,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 17,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 18,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 19,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 20,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 21,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 22,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 23,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 24,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 25,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 26,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 27,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 28,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 29,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 30,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 31,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 32,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 33,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 34,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 35,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 36,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 37,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 38,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 39,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 0,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 1,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 2,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 3,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 4,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 5,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 6,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 7,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 8,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 9,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 10,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 11,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 12,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 13,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 14,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 15,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 16,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 17,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 18,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 19,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 20,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 21,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 22,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 23,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 24,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 25,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 26,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 27,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 28,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 29,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 30,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 31,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 32,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 33,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 34,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 35,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 36,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 37,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 38,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_DEEP",
+        "x": 39,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 19,
+        "y": 22,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 20,
+        "y": 22,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 19,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 20,
+        "y": 23,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 19,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 20,
+        "y": 24,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 19,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 20,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 19,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 20,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 19,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BRIDGE",
+        "x": 20,
+        "y": 27,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 4,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 5,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 6,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 7,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 8,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 9,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 4,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 5,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 6,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 7,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 8,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 9,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 4,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 5,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 6,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 7,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 8,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 9,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 4,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 5,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 6,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 7,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 8,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 9,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 4,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 5,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_2",
+        "x": 6,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_3",
+        "x": 7,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_0",
+        "x": 8,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_1",
+        "x": 9,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_MOUNTAIN_PATH",
+        "x": 6,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 12,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 12,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 13,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 13,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 14,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 14,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 15,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 15,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 16,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 16,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 11,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 17,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_DOOR#0",
+        "x": 14,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 25,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 25,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 26,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 26,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 27,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 27,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 28,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 28,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 29,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 29,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 30,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 30,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 31,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 31,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 16,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 9,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 24,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_WALL",
+        "x": 32,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_DOOR#1",
+        "x": 28,
+        "y": 16,
+        "type": 1,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 2,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 3,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 4,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 4,
+        "y": 17,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 35,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 36,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 37,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 35,
+        "y": 17,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 9,
+        "y": 20,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 10,
+        "y": 20,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WALL",
+        "x": 10,
+        "y": 19,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_PLANT_0",
+        "x": 2,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_PLANT_1",
+        "x": 3,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_PLANT_2",
+        "x": 4,
+        "y": 8,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_PLANT_0",
+        "x": 35,
+        "y": 7,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_PLANT_1",
+        "x": 36,
+        "y": 7,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_PLANT_2",
+        "x": 37,
+        "y": 7,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND#1",
+        "x": 2,
+        "y": 20,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND#2",
+        "x": 7,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_SAND_DECO_1",
+        "x": 34,
+        "y": 20,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_TREE",
+        "x": 2,
+        "y": 6,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_TREE",
+        "x": 37,
+        "y": 6,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_NOTICE",
+        "x": 18,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_BANK",
+        "x": 21,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_GOLD",
+        "x": 22,
+        "y": 12,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ISOLATOR",
+        "x": 18,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_LAMP",
+        "x": 21,
+        "y": 15,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_STAIRS_DOWN",
+        "x": 29,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_GRATE",
+        "x": 30,
+        "y": 13,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROBOT",
+        "x": 22,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_KEY#0",
+        "x": 15,
+        "y": 14,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_PLANT",
+        "x": 5,
+        "y": 25,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_WATER_PLANT",
+        "x": 34,
+        "y": 26,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_START_POSITION",
+        "x": 19,
+        "y": 18,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROOF_6",
+        "x": 13,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROOF_7",
+        "x": 14,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROOF_8",
+        "x": 15,
+        "y": 11,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROOF_6",
+        "x": 27,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROOF_7",
+        "x": 28,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      },
+      {
+        "id": "OBJ_ROOF_8",
+        "x": 29,
+        "y": 10,
+        "type": 0,
+        "subType": 0
+      }
+    ]
+  }
+}

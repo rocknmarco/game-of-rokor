@@ -25,7 +25,17 @@ async function loadStyleAssets(manifestUrl, files) {
   const urls = Object.fromEntries(
     Object.entries(files).map(([key, value]) => [key, resolveAsset(manifestUrl, value)]),
   );
-  const [objects, objectsMap, landscape, landscapeMap, textures, stoneTexture, waterTexture, player, playerMap] = await Promise.all([
+  const [
+    objects,
+    objectsMap,
+    landscape,
+    landscapeMap,
+    textures,
+    stoneTexture,
+    waterTexture,
+    player,
+    playerMap,
+  ] = await Promise.all([
     loadImage(urls.objects),
     fetchJson(urls.objectsMap, 'Rokor-Objektatlas'),
     loadImage(urls.landscape),
@@ -37,7 +47,14 @@ async function loadStyleAssets(manifestUrl, files) {
     fetchJson(urls.playerMap, 'Rokor-Laufanimation'),
   ]);
   return {
-    images: { objects, landscape, textures, stoneTexture, waterTexture, player },
+    images: {
+      objects,
+      landscape,
+      textures,
+      stoneTexture,
+      waterTexture,
+      player,
+    },
     maps: { objects: objectsMap, landscape: landscapeMap, player: playerMap },
     urls,
   };

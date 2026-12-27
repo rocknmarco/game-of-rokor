@@ -1,0 +1,8070 @@
+{
+  "roomId": "ROOM_9001",
+  "roomObjectCount": 805,
+  "themes": [
+    "robot3-hd",
+    "sunny-ruins",
+    "aegean-marble",
+    "colonial-tropics",
+    "jade-jungle"
+  ],
+  "draws": [
+    {
+      "sourceKind": "renderer-base",
+      "id": "BASE_GROUND",
+      "gridX": 0,
+      "gridY": 0,
+      "layer": -1
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 0,
+      "id": "OBJ_WOOD_0",
+      "gridX": 0,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 1,
+      "id": "OBJ_WOOD_5",
+      "gridX": 0,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 2,
+      "id": "OBJ_WOOD_0",
+      "gridX": 0,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 3,
+      "id": "OBJ_WOOD_6",
+      "gridX": 0,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 4,
+      "id": "OBJ_WOOD_0",
+      "gridX": 1,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 5,
+      "id": "OBJ_WOOD_5",
+      "gridX": 1,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 6,
+      "id": "OBJ_WOOD_0",
+      "gridX": 1,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 7,
+      "id": "OBJ_WOOD_6",
+      "gridX": 1,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 8,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 9,
+      "id": "OBJ_WOOD_5",
+      "gridX": 2,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 10,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 11,
+      "id": "OBJ_WOOD_6",
+      "gridX": 2,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 12,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 13,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 14,
+      "id": "OBJ_WOOD_5",
+      "gridX": 3,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 15,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 16,
+      "id": "OBJ_WOOD_6",
+      "gridX": 3,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 17,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 18,
+      "id": "OBJ_WOOD_0",
+      "gridX": 4,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 19,
+      "id": "OBJ_WOOD_5",
+      "gridX": 4,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 20,
+      "id": "OBJ_WOOD_0",
+      "gridX": 4,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 21,
+      "id": "OBJ_WOOD_6",
+      "gridX": 4,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 22,
+      "id": "OBJ_WOOD_0",
+      "gridX": 4,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 23,
+      "id": "OBJ_WOOD_5",
+      "gridX": 4,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 24,
+      "id": "OBJ_WOOD_0",
+      "gridX": 5,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 25,
+      "id": "OBJ_WOOD_5",
+      "gridX": 5,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 26,
+      "id": "OBJ_WOOD_0",
+      "gridX": 5,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 27,
+      "id": "OBJ_WOOD_6",
+      "gridX": 5,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 28,
+      "id": "OBJ_WOOD_0",
+      "gridX": 5,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 29,
+      "id": "OBJ_WOOD_5",
+      "gridX": 5,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 30,
+      "id": "OBJ_WOOD_0",
+      "gridX": 6,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 31,
+      "id": "OBJ_WOOD_5",
+      "gridX": 6,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 32,
+      "id": "OBJ_WOOD_0",
+      "gridX": 6,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 33,
+      "id": "OBJ_WOOD_6",
+      "gridX": 6,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 34,
+      "id": "OBJ_WOOD_0",
+      "gridX": 6,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 35,
+      "id": "OBJ_WOOD_5",
+      "gridX": 6,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 36,
+      "id": "OBJ_WOOD_0",
+      "gridX": 7,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 37,
+      "id": "OBJ_WOOD_5",
+      "gridX": 7,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 38,
+      "id": "OBJ_WOOD_0",
+      "gridX": 7,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 39,
+      "id": "OBJ_WOOD_6",
+      "gridX": 7,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 40,
+      "id": "OBJ_WOOD_0",
+      "gridX": 7,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 41,
+      "id": "OBJ_WOOD_0",
+      "gridX": 8,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 42,
+      "id": "OBJ_WOOD_5",
+      "gridX": 8,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 43,
+      "id": "OBJ_WOOD_0",
+      "gridX": 8,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 44,
+      "id": "OBJ_WOOD_6",
+      "gridX": 8,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 45,
+      "id": "OBJ_WOOD_0",
+      "gridX": 8,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 46,
+      "id": "OBJ_WOOD_0",
+      "gridX": 9,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 47,
+      "id": "OBJ_WOOD_5",
+      "gridX": 9,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 48,
+      "id": "OBJ_WOOD_0",
+      "gridX": 9,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 49,
+      "id": "OBJ_WOOD_6",
+      "gridX": 9,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 50,
+      "id": "OBJ_WOOD_0",
+      "gridX": 9,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 51,
+      "id": "OBJ_WOOD_0",
+      "gridX": 10,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 52,
+      "id": "OBJ_WOOD_5",
+      "gridX": 10,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 53,
+      "id": "OBJ_WOOD_0",
+      "gridX": 10,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 54,
+      "id": "OBJ_WOOD_6",
+      "gridX": 10,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 55,
+      "id": "OBJ_WOOD_0",
+      "gridX": 10,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 56,
+      "id": "OBJ_WOOD_5",
+      "gridX": 10,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 57,
+      "id": "OBJ_WOOD_0",
+      "gridX": 11,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 58,
+      "id": "OBJ_WOOD_5",
+      "gridX": 11,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 59,
+      "id": "OBJ_WOOD_0",
+      "gridX": 11,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 60,
+      "id": "OBJ_WOOD_6",
+      "gridX": 11,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 61,
+      "id": "OBJ_WOOD_0",
+      "gridX": 11,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 62,
+      "id": "OBJ_WOOD_5",
+      "gridX": 11,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 63,
+      "id": "OBJ_WOOD_0",
+      "gridX": 12,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 64,
+      "id": "OBJ_WOOD_5",
+      "gridX": 12,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 65,
+      "id": "OBJ_WOOD_0",
+      "gridX": 12,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 66,
+      "id": "OBJ_WOOD_6",
+      "gridX": 12,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 67,
+      "id": "OBJ_WOOD_0",
+      "gridX": 12,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 68,
+      "id": "OBJ_WOOD_5",
+      "gridX": 12,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 69,
+      "id": "OBJ_WOOD_0",
+      "gridX": 12,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 70,
+      "id": "OBJ_WOOD_0",
+      "gridX": 13,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 71,
+      "id": "OBJ_WOOD_5",
+      "gridX": 13,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 72,
+      "id": "OBJ_WOOD_0",
+      "gridX": 13,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 73,
+      "id": "OBJ_WOOD_6",
+      "gridX": 13,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 74,
+      "id": "OBJ_WOOD_0",
+      "gridX": 13,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 75,
+      "id": "OBJ_WOOD_5",
+      "gridX": 13,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 76,
+      "id": "OBJ_WOOD_0",
+      "gridX": 13,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 77,
+      "id": "OBJ_WOOD_0",
+      "gridX": 14,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 78,
+      "id": "OBJ_WOOD_5",
+      "gridX": 14,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 79,
+      "id": "OBJ_WOOD_0",
+      "gridX": 14,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 80,
+      "id": "OBJ_WOOD_6",
+      "gridX": 14,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 81,
+      "id": "OBJ_WOOD_0",
+      "gridX": 14,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 82,
+      "id": "OBJ_WOOD_5",
+      "gridX": 14,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 83,
+      "id": "OBJ_WOOD_0",
+      "gridX": 15,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 84,
+      "id": "OBJ_WOOD_5",
+      "gridX": 15,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 85,
+      "id": "OBJ_WOOD_0",
+      "gridX": 15,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 86,
+      "id": "OBJ_WOOD_6",
+      "gridX": 15,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 87,
+      "id": "OBJ_WOOD_0",
+      "gridX": 15,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 88,
+      "id": "OBJ_WOOD_5",
+      "gridX": 15,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 89,
+      "id": "OBJ_WOOD_0",
+      "gridX": 16,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 90,
+      "id": "OBJ_WOOD_5",
+      "gridX": 16,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 91,
+      "id": "OBJ_WOOD_0",
+      "gridX": 16,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 92,
+      "id": "OBJ_WOOD_6",
+      "gridX": 16,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 93,
+      "id": "OBJ_WOOD_0",
+      "gridX": 16,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 94,
+      "id": "OBJ_WOOD_5",
+      "gridX": 16,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 95,
+      "id": "OBJ_WOOD_0",
+      "gridX": 17,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 96,
+      "id": "OBJ_WOOD_5",
+      "gridX": 17,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 97,
+      "id": "OBJ_WOOD_0",
+      "gridX": 17,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 98,
+      "id": "OBJ_WOOD_6",
+      "gridX": 17,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 99,
+      "id": "OBJ_WOOD_0",
+      "gridX": 17,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 100,
+      "id": "OBJ_WOOD_5",
+      "gridX": 17,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 101,
+      "id": "OBJ_WOOD_0",
+      "gridX": 17,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 102,
+      "id": "OBJ_WOOD_0",
+      "gridX": 18,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 103,
+      "id": "OBJ_WOOD_5",
+      "gridX": 18,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 104,
+      "id": "OBJ_WOOD_0",
+      "gridX": 18,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 105,
+      "id": "OBJ_WOOD_6",
+      "gridX": 18,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 106,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 18,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 107,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 18,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 108,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 18,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 109,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 110,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 111,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 112,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 113,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 114,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 115,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 19,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 116,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 20,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 117,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 20,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 118,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 20,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 119,
+      "id": "OBJ_WOOD_PATH",
+      "gridX": 20,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 120,
+      "id": "OBJ_WOOD_0",
+      "gridX": 20,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 121,
+      "id": "OBJ_WOOD_5",
+      "gridX": 20,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 122,
+      "id": "OBJ_WOOD_0",
+      "gridX": 20,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 123,
+      "id": "OBJ_WOOD_0",
+      "gridX": 21,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 124,
+      "id": "OBJ_WOOD_5",
+      "gridX": 21,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 125,
+      "id": "OBJ_WOOD_0",
+      "gridX": 21,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 126,
+      "id": "OBJ_WOOD_6",
+      "gridX": 21,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 127,
+      "id": "OBJ_WOOD_0",
+      "gridX": 21,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 128,
+      "id": "OBJ_WOOD_5",
+      "gridX": 21,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 129,
+      "id": "OBJ_WOOD_0",
+      "gridX": 21,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 130,
+      "id": "OBJ_WOOD_0",
+      "gridX": 22,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 131,
+      "id": "OBJ_WOOD_5",
+      "gridX": 22,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 132,
+      "id": "OBJ_WOOD_0",
+      "gridX": 22,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 133,
+      "id": "OBJ_WOOD_6",
+      "gridX": 22,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 134,
+      "id": "OBJ_WOOD_0",
+      "gridX": 22,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 135,
+      "id": "OBJ_WOOD_5",
+      "gridX": 22,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 136,
+      "id": "OBJ_WOOD_0",
+      "gridX": 23,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 137,
+      "id": "OBJ_WOOD_5",
+      "gridX": 23,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 138,
+      "id": "OBJ_WOOD_0",
+      "gridX": 23,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 139,
+      "id": "OBJ_WOOD_6",
+      "gridX": 23,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 140,
+      "id": "OBJ_WOOD_0",
+      "gridX": 23,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 141,
+      "id": "OBJ_WOOD_5",
+      "gridX": 23,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 142,
+      "id": "OBJ_WOOD_0",
+      "gridX": 24,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 143,
+      "id": "OBJ_WOOD_5",
+      "gridX": 24,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 144,
+      "id": "OBJ_WOOD_0",
+      "gridX": 24,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 145,
+      "id": "OBJ_WOOD_6",
+      "gridX": 24,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 146,
+      "id": "OBJ_WOOD_0",
+      "gridX": 24,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 147,
+      "id": "OBJ_WOOD_5",
+      "gridX": 24,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 148,
+      "id": "OBJ_WOOD_0",
+      "gridX": 25,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 149,
+      "id": "OBJ_WOOD_5",
+      "gridX": 25,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 150,
+      "id": "OBJ_WOOD_0",
+      "gridX": 25,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 151,
+      "id": "OBJ_WOOD_6",
+      "gridX": 25,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 152,
+      "id": "OBJ_WOOD_0",
+      "gridX": 25,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 153,
+      "id": "OBJ_WOOD_0",
+      "gridX": 26,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 154,
+      "id": "OBJ_WOOD_5",
+      "gridX": 26,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 155,
+      "id": "OBJ_WOOD_0",
+      "gridX": 26,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 156,
+      "id": "OBJ_WOOD_6",
+      "gridX": 26,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 157,
+      "id": "OBJ_WOOD_0",
+      "gridX": 26,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 158,
+      "id": "OBJ_WOOD_0",
+      "gridX": 27,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 159,
+      "id": "OBJ_WOOD_5",
+      "gridX": 27,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 160,
+      "id": "OBJ_WOOD_0",
+      "gridX": 27,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 161,
+      "id": "OBJ_WOOD_6",
+      "gridX": 27,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 162,
+      "id": "OBJ_WOOD_0",
+      "gridX": 27,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 163,
+      "id": "OBJ_WOOD_0",
+      "gridX": 28,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 164,
+      "id": "OBJ_WOOD_5",
+      "gridX": 28,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 165,
+      "id": "OBJ_WOOD_0",
+      "gridX": 28,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 166,
+      "id": "OBJ_WOOD_6",
+      "gridX": 28,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 167,
+      "id": "OBJ_WOOD_0",
+      "gridX": 28,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 168,
+      "id": "OBJ_WOOD_5",
+      "gridX": 28,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 169,
+      "id": "OBJ_WOOD_0",
+      "gridX": 29,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 170,
+      "id": "OBJ_WOOD_5",
+      "gridX": 29,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 171,
+      "id": "OBJ_WOOD_0",
+      "gridX": 29,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 172,
+      "id": "OBJ_WOOD_6",
+      "gridX": 29,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 173,
+      "id": "OBJ_WOOD_0",
+      "gridX": 29,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 174,
+      "id": "OBJ_WOOD_5",
+      "gridX": 29,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 175,
+      "id": "OBJ_WOOD_0",
+      "gridX": 30,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 176,
+      "id": "OBJ_WOOD_5",
+      "gridX": 30,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 177,
+      "id": "OBJ_WOOD_0",
+      "gridX": 30,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 178,
+      "id": "OBJ_WOOD_6",
+      "gridX": 30,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 179,
+      "id": "OBJ_WOOD_0",
+      "gridX": 30,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 180,
+      "id": "OBJ_WOOD_5",
+      "gridX": 30,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 181,
+      "id": "OBJ_WOOD_0",
+      "gridX": 30,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 182,
+      "id": "OBJ_WOOD_0",
+      "gridX": 31,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 183,
+      "id": "OBJ_WOOD_5",
+      "gridX": 31,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 184,
+      "id": "OBJ_WOOD_0",
+      "gridX": 31,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 185,
+      "id": "OBJ_WOOD_6",
+      "gridX": 31,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 186,
+      "id": "OBJ_WOOD_0",
+      "gridX": 31,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 187,
+      "id": "OBJ_WOOD_5",
+      "gridX": 31,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 188,
+      "id": "OBJ_WOOD_0",
+      "gridX": 31,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 189,
+      "id": "OBJ_WOOD_0",
+      "gridX": 32,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 190,
+      "id": "OBJ_WOOD_5",
+      "gridX": 32,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 191,
+      "id": "OBJ_WOOD_0",
+      "gridX": 32,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 192,
+      "id": "OBJ_WOOD_6",
+      "gridX": 32,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 193,
+      "id": "OBJ_WOOD_0",
+      "gridX": 32,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 194,
+      "id": "OBJ_WOOD_5",
+      "gridX": 32,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 195,
+      "id": "OBJ_WOOD_0",
+      "gridX": 32,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 196,
+      "id": "OBJ_WOOD_0",
+      "gridX": 33,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 197,
+      "id": "OBJ_WOOD_5",
+      "gridX": 33,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 198,
+      "id": "OBJ_WOOD_0",
+      "gridX": 33,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 199,
+      "id": "OBJ_WOOD_6",
+      "gridX": 33,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 200,
+      "id": "OBJ_WOOD_0",
+      "gridX": 33,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 201,
+      "id": "OBJ_WOOD_5",
+      "gridX": 33,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 202,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 203,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 204,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 205,
+      "id": "OBJ_WOOD_6",
+      "gridX": 34,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 206,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 207,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 5,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 208,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 209,
+      "id": "OBJ_WOOD_5",
+      "gridX": 35,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 210,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 211,
+      "id": "OBJ_WOOD_6",
+      "gridX": 35,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 212,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 213,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 214,
+      "id": "OBJ_WOOD_5",
+      "gridX": 36,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 215,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 216,
+      "id": "OBJ_WOOD_6",
+      "gridX": 36,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 217,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 218,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 219,
+      "id": "OBJ_WOOD_5",
+      "gridX": 37,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 220,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 221,
+      "id": "OBJ_WOOD_6",
+      "gridX": 37,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 222,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 4,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 223,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 224,
+      "id": "OBJ_WOOD_5",
+      "gridX": 38,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 225,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 226,
+      "id": "OBJ_WOOD_6",
+      "gridX": 38,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 227,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 0,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 228,
+      "id": "OBJ_WOOD_5",
+      "gridX": 39,
+      "gridY": 1,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 229,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 2,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 230,
+      "id": "OBJ_WOOD_6",
+      "gridX": 39,
+      "gridY": 3,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 231,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 232,
+      "id": "OBJ_WOOD_6",
+      "gridX": 35,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 233,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 234,
+      "id": "OBJ_WOOD_5",
+      "gridX": 37,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 235,
+      "id": "OBJ_WOOD_6",
+      "gridX": 38,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 236,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 237,
+      "id": "OBJ_WOOD_5",
+      "gridX": 33,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 238,
+      "id": "OBJ_WOOD_6",
+      "gridX": 34,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 239,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 240,
+      "id": "OBJ_WOOD_5",
+      "gridX": 36,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 241,
+      "id": "OBJ_WOOD_6",
+      "gridX": 37,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 242,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 243,
+      "id": "OBJ_WOOD_5",
+      "gridX": 39,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 244,
+      "id": "OBJ_WOOD_6",
+      "gridX": 33,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 245,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 246,
+      "id": "OBJ_WOOD_5",
+      "gridX": 35,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 247,
+      "id": "OBJ_WOOD_6",
+      "gridX": 36,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 248,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 249,
+      "id": "OBJ_WOOD_5",
+      "gridX": 38,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 250,
+      "id": "OBJ_WOOD_6",
+      "gridX": 39,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 251,
+      "id": "OBJ_WOOD_0",
+      "gridX": 33,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 252,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 253,
+      "id": "OBJ_WOOD_6",
+      "gridX": 35,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 254,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 255,
+      "id": "OBJ_WOOD_5",
+      "gridX": 37,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 256,
+      "id": "OBJ_WOOD_6",
+      "gridX": 38,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 257,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 258,
+      "id": "OBJ_WOOD_6",
+      "gridX": 34,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 259,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 260,
+      "id": "OBJ_WOOD_5",
+      "gridX": 36,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 261,
+      "id": "OBJ_WOOD_6",
+      "gridX": 37,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 262,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 263,
+      "id": "OBJ_WOOD_5",
+      "gridX": 39,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 264,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 265,
+      "id": "OBJ_WOOD_5",
+      "gridX": 35,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 266,
+      "id": "OBJ_WOOD_6",
+      "gridX": 36,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 267,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 268,
+      "id": "OBJ_WOOD_5",
+      "gridX": 38,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 269,
+      "id": "OBJ_WOOD_6",
+      "gridX": 39,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 270,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 271,
+      "id": "OBJ_WOOD_6",
+      "gridX": 35,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 272,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 273,
+      "id": "OBJ_WOOD_5",
+      "gridX": 37,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 274,
+      "id": "OBJ_WOOD_6",
+      "gridX": 38,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 275,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 276,
+      "id": "OBJ_WOOD_6",
+      "gridX": 34,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 277,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 278,
+      "id": "OBJ_WOOD_5",
+      "gridX": 36,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 279,
+      "id": "OBJ_WOOD_6",
+      "gridX": 37,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 280,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 281,
+      "id": "OBJ_WOOD_5",
+      "gridX": 39,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 282,
+      "id": "OBJ_WOOD_6",
+      "gridX": 33,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 283,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 284,
+      "id": "OBJ_WOOD_5",
+      "gridX": 35,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 285,
+      "id": "OBJ_WOOD_6",
+      "gridX": 36,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 286,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 287,
+      "id": "OBJ_WOOD_5",
+      "gridX": 38,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 288,
+      "id": "OBJ_WOOD_6",
+      "gridX": 39,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 289,
+      "id": "OBJ_WOOD_0",
+      "gridX": 33,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 290,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 291,
+      "id": "OBJ_WOOD_6",
+      "gridX": 35,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 292,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 293,
+      "id": "OBJ_WOOD_5",
+      "gridX": 37,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 294,
+      "id": "OBJ_WOOD_6",
+      "gridX": 38,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 295,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 296,
+      "id": "OBJ_WOOD_5",
+      "gridX": 33,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 297,
+      "id": "OBJ_WOOD_6",
+      "gridX": 34,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 298,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 299,
+      "id": "OBJ_WOOD_5",
+      "gridX": 36,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 300,
+      "id": "OBJ_WOOD_6",
+      "gridX": 37,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 301,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 302,
+      "id": "OBJ_WOOD_5",
+      "gridX": 39,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 303,
+      "id": "OBJ_WOOD_0",
+      "gridX": 34,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 304,
+      "id": "OBJ_WOOD_5",
+      "gridX": 35,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 305,
+      "id": "OBJ_WOOD_6",
+      "gridX": 36,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 306,
+      "id": "OBJ_WOOD_0",
+      "gridX": 37,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 307,
+      "id": "OBJ_WOOD_5",
+      "gridX": 38,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 308,
+      "id": "OBJ_WOOD_6",
+      "gridX": 39,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 309,
+      "id": "OBJ_WOOD_5",
+      "gridX": 34,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 310,
+      "id": "OBJ_WOOD_6",
+      "gridX": 35,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 311,
+      "id": "OBJ_WOOD_0",
+      "gridX": 36,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 312,
+      "id": "OBJ_WOOD_5",
+      "gridX": 37,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 313,
+      "id": "OBJ_WOOD_6",
+      "gridX": 38,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 314,
+      "id": "OBJ_WOOD_0",
+      "gridX": 39,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 315,
+      "id": "OBJ_WOOD_6",
+      "gridX": 34,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 316,
+      "id": "OBJ_WOOD_0",
+      "gridX": 35,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 317,
+      "id": "OBJ_WOOD_5",
+      "gridX": 36,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 318,
+      "id": "OBJ_WOOD_6",
+      "gridX": 37,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 319,
+      "id": "OBJ_WOOD_0",
+      "gridX": 38,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 320,
+      "id": "OBJ_WOOD_5",
+      "gridX": 39,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 321,
+      "id": "OBJ_WOOD_5",
+      "gridX": 0,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 322,
+      "id": "OBJ_WOOD_6",
+      "gridX": 1,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 323,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 324,
+      "id": "OBJ_WOOD_5",
+      "gridX": 3,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 325,
+      "id": "OBJ_WOOD_0",
+      "gridX": 0,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 326,
+      "id": "OBJ_WOOD_5",
+      "gridX": 1,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 327,
+      "id": "OBJ_WOOD_6",
+      "gridX": 2,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 328,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 329,
+      "id": "OBJ_WOOD_6",
+      "gridX": 0,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 330,
+      "id": "OBJ_WOOD_0",
+      "gridX": 1,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 331,
+      "id": "OBJ_WOOD_5",
+      "gridX": 2,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 332,
+      "id": "OBJ_WOOD_6",
+      "gridX": 3,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 333,
+      "id": "OBJ_WOOD_0",
+      "gridX": 4,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 334,
+      "id": "OBJ_WOOD_5",
+      "gridX": 0,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 335,
+      "id": "OBJ_WOOD_6",
+      "gridX": 1,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 336,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 337,
+      "id": "OBJ_WOOD_5",
+      "gridX": 3,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 338,
+      "id": "OBJ_WOOD_6",
+      "gridX": 4,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 339,
+      "id": "OBJ_WOOD_0",
+      "gridX": 0,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 340,
+      "id": "OBJ_WOOD_5",
+      "gridX": 1,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 341,
+      "id": "OBJ_WOOD_6",
+      "gridX": 2,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 342,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 343,
+      "id": "OBJ_WOOD_6",
+      "gridX": 0,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 344,
+      "id": "OBJ_WOOD_0",
+      "gridX": 1,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 345,
+      "id": "OBJ_WOOD_5",
+      "gridX": 2,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 346,
+      "id": "OBJ_WOOD_6",
+      "gridX": 3,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 347,
+      "id": "OBJ_WOOD_5",
+      "gridX": 0,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 348,
+      "id": "OBJ_WOOD_6",
+      "gridX": 1,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 349,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 350,
+      "id": "OBJ_WOOD_5",
+      "gridX": 3,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 351,
+      "id": "OBJ_WOOD_0",
+      "gridX": 0,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 352,
+      "id": "OBJ_WOOD_5",
+      "gridX": 1,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 353,
+      "id": "OBJ_WOOD_6",
+      "gridX": 2,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 354,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 355,
+      "id": "OBJ_WOOD_5",
+      "gridX": 4,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 356,
+      "id": "OBJ_WOOD_6",
+      "gridX": 0,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 357,
+      "id": "OBJ_WOOD_0",
+      "gridX": 1,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 358,
+      "id": "OBJ_WOOD_5",
+      "gridX": 2,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 359,
+      "id": "OBJ_WOOD_6",
+      "gridX": 3,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 360,
+      "id": "OBJ_WOOD_5",
+      "gridX": 0,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 361,
+      "id": "OBJ_WOOD_6",
+      "gridX": 1,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 362,
+      "id": "OBJ_WOOD_0",
+      "gridX": 2,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 363,
+      "id": "OBJ_WOOD_5",
+      "gridX": 3,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 364,
+      "id": "OBJ_WOOD_0",
+      "gridX": 0,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 365,
+      "id": "OBJ_WOOD_5",
+      "gridX": 1,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 366,
+      "id": "OBJ_WOOD_6",
+      "gridX": 2,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 367,
+      "id": "OBJ_WOOD_0",
+      "gridX": 3,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 368,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 0,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 369,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 0,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 370,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 0,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 371,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 0,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 372,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 0,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 373,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 0,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 374,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 1,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 375,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 1,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 376,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 1,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 377,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 1,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 378,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 1,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 379,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 1,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 380,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 2,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 381,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 2,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 382,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 2,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 383,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 2,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 384,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 2,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 385,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 2,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 386,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 3,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 387,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 3,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 388,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 3,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 389,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 3,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 390,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 3,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 391,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 4,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 392,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 4,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 393,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 4,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 394,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 4,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 395,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 4,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 396,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 5,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 397,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 5,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 398,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 5,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 399,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 5,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 400,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 5,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 401,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 6,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 402,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 6,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 403,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 6,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 404,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 6,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 405,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 6,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 406,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 6,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 407,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 7,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 408,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 7,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 409,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 7,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 410,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 7,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 411,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 7,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 412,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 7,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 413,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 8,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 414,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 8,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 415,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 8,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 416,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 8,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 417,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 8,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 418,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 9,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 419,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 9,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 420,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 9,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 421,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 9,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 422,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 9,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 423,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 10,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 424,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 10,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 425,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 10,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 426,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 10,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 427,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 11,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 428,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 11,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 429,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 11,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 430,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 11,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 431,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 12,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 432,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 12,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 433,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 12,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 434,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 12,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 435,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 12,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 436,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 13,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 437,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 13,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 438,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 13,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 439,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 13,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 440,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 13,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 441,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 14,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 442,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 14,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 443,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 14,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 444,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 14,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 445,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 14,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 446,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 14,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 447,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 15,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 448,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 15,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 449,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 15,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 450,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 15,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 451,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 15,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 452,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 15,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 453,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 16,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 454,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 16,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 455,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 16,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 456,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 16,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 457,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 16,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 458,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 16,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 459,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 17,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 460,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 17,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 461,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 17,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 462,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 17,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 463,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 17,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 464,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 17,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 465,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 17,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 466,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 18,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 467,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 18,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 468,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 18,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 469,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 18,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 470,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 18,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 471,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 18,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 472,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 18,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 473,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 19,
+      "gridY": 20,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 474,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 475,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 476,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 477,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 478,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 479,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 480,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 19,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 481,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 20,
+      "gridY": 20,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 482,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 483,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 484,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 485,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 486,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 487,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 488,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 20,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 489,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 21,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 490,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 21,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 491,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 21,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 492,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 21,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 493,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 21,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 494,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 21,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 495,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 21,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 496,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 22,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 497,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 22,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 498,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 22,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 499,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 22,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 500,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 22,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 501,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 22,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 502,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 23,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 503,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 23,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 504,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 23,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 505,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 23,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 506,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 23,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 507,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 23,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 508,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 24,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 509,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 24,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 510,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 24,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 511,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 24,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 512,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 24,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 513,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 25,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 514,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 25,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 515,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 25,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 516,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 25,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 517,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 25,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 518,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 26,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 519,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 26,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 520,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 26,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 521,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 26,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 522,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 26,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 523,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 27,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 524,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 27,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 525,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 27,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 526,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 27,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 527,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 27,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 528,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 27,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 529,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 28,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 530,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 28,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 531,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 28,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 532,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 28,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 533,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 28,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 534,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 28,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 535,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 29,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 536,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 29,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 537,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 29,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 538,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 29,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 539,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 29,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 540,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 29,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 541,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 29,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 542,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 30,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 543,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 30,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 544,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 30,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 545,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 30,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 546,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 30,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 547,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 30,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 548,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 30,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 549,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 31,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 550,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 31,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 551,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 31,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 552,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 31,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 553,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 31,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 554,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 31,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 555,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 32,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 556,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 32,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 557,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 32,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 558,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 32,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 559,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 32,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 560,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 32,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 561,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 33,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 562,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 33,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 563,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 33,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 564,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 33,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 565,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 33,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 566,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 34,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 567,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 34,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 568,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 34,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 569,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 34,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 570,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 34,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 571,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 35,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 572,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 35,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 573,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 35,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 574,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 35,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 575,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 35,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 576,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 35,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 577,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 36,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 578,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 36,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 579,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 36,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 580,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 36,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 581,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 36,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 582,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 36,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 583,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 37,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 584,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 37,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 585,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 37,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 586,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 37,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 587,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 37,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 588,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 37,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 589,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 37,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 590,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 38,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 591,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 38,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 592,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 38,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 593,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 38,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 594,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 38,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 595,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 38,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 596,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 38,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 597,
+      "id": "OBJ_WATER_SHALLOW",
+      "gridX": 39,
+      "gridY": 21,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 598,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 39,
+      "gridY": 22,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 599,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 39,
+      "gridY": 23,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 600,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 39,
+      "gridY": 24,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 601,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 39,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 602,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 39,
+      "gridY": 26,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 603,
+      "id": "OBJ_WATER_DEEP",
+      "gridX": 39,
+      "gridY": 27,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 604,
+      "id": "OBJ_PATH",
+      "gridX": 18,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 605,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 6,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 606,
+      "id": "OBJ_PATH",
+      "gridX": 18,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 607,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 7,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 608,
+      "id": "OBJ_PATH",
+      "gridX": 18,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 609,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 8,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 610,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 611,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 612,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 613,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 614,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 615,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 616,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 617,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 618,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 619,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 620,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 621,
+      "id": "OBJ_PATH",
+      "gridX": 21,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 622,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 623,
+      "id": "OBJ_PATH",
+      "gridX": 21,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 624,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 625,
+      "id": "OBJ_PATH",
+      "gridX": 21,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 626,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 627,
+      "id": "OBJ_PATH",
+      "gridX": 21,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 628,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 629,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 630,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 631,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 632,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 20,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 633,
+      "id": "OBJ_PATH",
+      "gridX": 20,
+      "gridY": 20,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 634,
+      "id": "OBJ_PATH",
+      "gridX": 7,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 635,
+      "id": "OBJ_PATH",
+      "gridX": 8,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 636,
+      "id": "OBJ_PATH",
+      "gridX": 9,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 637,
+      "id": "OBJ_PATH",
+      "gridX": 10,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 638,
+      "id": "OBJ_PATH",
+      "gridX": 11,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 639,
+      "id": "OBJ_PATH",
+      "gridX": 12,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 640,
+      "id": "OBJ_PATH",
+      "gridX": 13,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 641,
+      "id": "OBJ_PATH",
+      "gridX": 14,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 642,
+      "id": "OBJ_PATH",
+      "gridX": 15,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 643,
+      "id": "OBJ_PATH",
+      "gridX": 16,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 644,
+      "id": "OBJ_PATH",
+      "gridX": 17,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 645,
+      "id": "OBJ_PATH",
+      "gridX": 18,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 646,
+      "id": "OBJ_PATH",
+      "gridX": 19,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 647,
+      "id": "OBJ_PATH",
+      "gridX": 21,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 648,
+      "id": "OBJ_PATH",
+      "gridX": 22,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 649,
+      "id": "OBJ_PATH",
+      "gridX": 23,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 650,
+      "id": "OBJ_PATH",
+      "gridX": 24,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 651,
+      "id": "OBJ_PATH",
+      "gridX": 25,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 652,
+      "id": "OBJ_PATH",
+      "gridX": 26,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 653,
+      "id": "OBJ_PATH",
+      "gridX": 27,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 654,
+      "id": "OBJ_PATH",
+      "gridX": 28,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 655,
+      "id": "OBJ_PATH",
+      "gridX": 29,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 656,
+      "id": "OBJ_PATH",
+      "gridX": 30,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 657,
+      "id": "OBJ_PATH",
+      "gridX": 31,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 658,
+      "id": "OBJ_PATH",
+      "gridX": 32,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 659,
+      "id": "OBJ_PATH",
+      "gridX": 23,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 660,
+      "id": "OBJ_PATH",
+      "gridX": 24,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 661,
+      "id": "OBJ_PATH",
+      "gridX": 25,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 662,
+      "id": "OBJ_PATH",
+      "gridX": 26,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 663,
+      "id": "OBJ_PATH",
+      "gridX": 27,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 664,
+      "id": "OBJ_PATH",
+      "gridX": 28,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 665,
+      "id": "OBJ_PATH",
+      "gridX": 29,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 666,
+      "id": "OBJ_PATH",
+      "gridX": 30,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 683,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 13,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 684,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 14,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 685,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 15,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 686,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 16,
+      "gridY": 9,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 687,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 12,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 688,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 13,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 689,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 14,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 690,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 15,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 691,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 16,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 692,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 17,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 693,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 11,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 694,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 12,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 695,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 13,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 696,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 14,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 697,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 15,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 698,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 16,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 699,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 17,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 700,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 18,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 701,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 11,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 702,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 12,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 703,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 13,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 704,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 14,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 705,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 15,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 706,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 16,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 707,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 17,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 708,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 18,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 709,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 12,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 710,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 13,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 711,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 14,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 712,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 15,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 713,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 16,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 714,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 17,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 715,
+      "id": "OBJ_MOUNTAIN_0",
+      "gridX": 13,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 716,
+      "id": "OBJ_MOUNTAIN_1",
+      "gridX": 14,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 717,
+      "id": "OBJ_MOUNTAIN_2",
+      "gridX": 15,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 718,
+      "id": "OBJ_MOUNTAIN_3",
+      "gridX": 16,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 719,
+      "id": "OBJ_MOUNTAIN_PATH",
+      "gridX": 15,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 720,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 721,
+      "id": "OBJ_WALL",
+      "gridX": 6,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 722,
+      "id": "OBJ_WALL",
+      "gridX": 7,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 723,
+      "id": "OBJ_WALL",
+      "gridX": 8,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 724,
+      "id": "OBJ_WALL",
+      "gridX": 9,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 725,
+      "id": "OBJ_WALL",
+      "gridX": 10,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 726,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 727,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 728,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 729,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 730,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 17,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 731,
+      "id": "OBJ_WALL",
+      "gridX": 5,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 732,
+      "id": "OBJ_WALL",
+      "gridX": 6,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 733,
+      "id": "OBJ_WALL",
+      "gridX": 7,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 734,
+      "id": "OBJ_WALL",
+      "gridX": 8,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 735,
+      "id": "OBJ_WALL",
+      "gridX": 10,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 736,
+      "id": "OBJ_WALL",
+      "gridX": 10,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 741,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 23,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 742,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 24,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 743,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 25,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 744,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 26,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 745,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 27,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 746,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 28,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 747,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 29,
+      "gridY": 10,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 748,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 23,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 749,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 29,
+      "gridY": 11,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 750,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 23,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 751,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 29,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 752,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 23,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 753,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 29,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 754,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 23,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 755,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 29,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 756,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 23,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 757,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 29,
+      "gridY": 15,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 758,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 24,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 759,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 25,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 760,
+      "id": "OBJ_SAND_WALL",
+      "gridX": 26,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 765,
+      "id": "OBJ_WALL",
+      "gridX": 32,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 766,
+      "id": "OBJ_WALL",
+      "gridX": 33,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 767,
+      "id": "OBJ_WALL",
+      "gridX": 34,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 768,
+      "id": "OBJ_WALL",
+      "gridX": 35,
+      "gridY": 12,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 769,
+      "id": "OBJ_WALL",
+      "gridX": 32,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 770,
+      "id": "OBJ_WALL",
+      "gridX": 32,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 771,
+      "id": "OBJ_WALL",
+      "gridX": 35,
+      "gridY": 13,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 772,
+      "id": "OBJ_WALL",
+      "gridX": 35,
+      "gridY": 14,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 773,
+      "id": "OBJ_WALL",
+      "gridX": 33,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 774,
+      "id": "OBJ_WALL",
+      "gridX": 34,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 775,
+      "id": "OBJ_WALL",
+      "gridX": 35,
+      "gridY": 16,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 786,
+      "id": "OBJ_SAND#1",
+      "gridX": 7,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 787,
+      "id": "OBJ_SAND#2",
+      "gridX": 12,
+      "gridY": 18,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 788,
+      "id": "OBJ_SAND_DECO_1",
+      "gridX": 27,
+      "gridY": 19,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 802,
+      "id": "OBJ_WATER_PLANT",
+      "gridX": 6,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 803,
+      "id": "OBJ_WATER_PLANT",
+      "gridX": 34,
+      "gridY": 25,
+      "layer": 0,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 737,
+      "id": "OBJ_DOOR#0",
+      "gridX": 8,
+      "gridY": 18,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 761,
+      "id": "OBJ_DOOR#1",
+      "gridX": 26,
+      "gridY": 16,
+      "layer": 10,
+      "type": 1,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 776,
+      "id": "OBJ_DOOR#0",
+      "gridX": 34,
+      "gridY": 16,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 777,
+      "id": "OBJ_SAND_PLANT_0",
+      "gridX": 6,
+      "gridY": 7,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 778,
+      "id": "OBJ_SAND_PLANT_1",
+      "gridX": 8,
+      "gridY": 8,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 779,
+      "id": "OBJ_SAND_PLANT_2",
+      "gridX": 10,
+      "gridY": 7,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 780,
+      "id": "OBJ_SAND_PLANT_0",
+      "gridX": 28,
+      "gridY": 7,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 781,
+      "id": "OBJ_SAND_PLANT_1",
+      "gridX": 30,
+      "gridY": 8,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 782,
+      "id": "OBJ_SAND_PLANT_2",
+      "gridX": 31,
+      "gridY": 7,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 783,
+      "id": "OBJ_SAND_PLANT_0",
+      "gridX": 3,
+      "gridY": 20,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 784,
+      "id": "OBJ_SAND_PLANT_1",
+      "gridX": 11,
+      "gridY": 20,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 785,
+      "id": "OBJ_SAND_PLANT_2",
+      "gridX": 30,
+      "gridY": 20,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 789,
+      "id": "OBJ_TREE",
+      "gridX": 4,
+      "gridY": 7,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 790,
+      "id": "OBJ_TREE",
+      "gridX": 33,
+      "gridY": 7,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 791,
+      "id": "OBJ_NOTICE",
+      "gridX": 17,
+      "gridY": 15,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 792,
+      "id": "OBJ_BANK",
+      "gridX": 22,
+      "gridY": 15,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 793,
+      "id": "OBJ_BANK",
+      "gridX": 23,
+      "gridY": 15,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 794,
+      "id": "OBJ_GOLD",
+      "gridX": 24,
+      "gridY": 14,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 795,
+      "id": "OBJ_GOLD",
+      "gridX": 31,
+      "gridY": 15,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 796,
+      "id": "OBJ_ISOLATOR",
+      "gridX": 18,
+      "gridY": 17,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 797,
+      "id": "OBJ_LAMP",
+      "gridX": 22,
+      "gridY": 17,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 798,
+      "id": "OBJ_STAIRS_DOWN",
+      "gridX": 27,
+      "gridY": 14,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 799,
+      "id": "OBJ_GRATE",
+      "gridX": 28,
+      "gridY": 14,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 801,
+      "id": "OBJ_KEY#0",
+      "gridX": 9,
+      "gridY": 17,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 804,
+      "id": "OBJ_START_POSITION",
+      "gridX": 19,
+      "gridY": 17,
+      "layer": 10,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 800,
+      "id": "OBJ_ROBOT",
+      "gridX": 22,
+      "gridY": 18,
+      "layer": 11,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 667,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 20,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 668,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 20,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 669,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 21,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 670,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 21,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 671,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 22,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 672,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 22,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 673,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 23,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 674,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 23,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 675,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 24,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 676,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 24,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 677,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 25,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 678,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 25,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 679,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 26,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 680,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 26,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 681,
+      "id": "OBJ_BRIDGE",
+      "gridX": 19,
+      "gridY": 27,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 682,
+      "id": "OBJ_BRIDGE",
+      "gridX": 20,
+      "gridY": 27,
+      "layer": 20,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 738,
+      "id": "OBJ_ROOF_6",
+      "gridX": 7,
+      "gridY": 13,
+      "layer": 30,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 739,
+      "id": "OBJ_ROOF_7",
+      "gridX": 8,
+      "gridY": 13,
+      "layer": 30,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 740,
+      "id": "OBJ_ROOF_8",
+      "gridX": 9,
+      "gridY": 13,
+      "layer": 30,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 762,
+      "id": "OBJ_ROOF_6",
+      "gridX": 25,
+      "gridY": 11,
+      "layer": 30,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 763,
+      "id": "OBJ_ROOF_7",
+      "gridX": 26,
+      "gridY": 11,
+      "layer": 30,
+      "type": 0,
+      "subType": 0
+    },
+    {
+      "sourceKind": "room-object",
+      "objectIndex": 764,
+      "id": "OBJ_ROOF_8",
+      "gridX": 27,
+      "gridY": 11,
+      "layer": 30,
+      "type": 0,
+      "subType": 0
+    }
+  ]
+}

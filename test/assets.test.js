@@ -47,6 +47,13 @@ test('the maritime terrain atlas has four production-size texture panels', async
   assert.equal(png.readUInt32BE(20), 1024);
 });
 
+test('the Tobor world materials provide four room-wide landscape panels', async () => {
+  const png = await readFile(new URL('tobor-world-materials-v1.png', assetUrl));
+  assert.equal(png.toString('ascii', 1, 4), 'PNG');
+  assert.equal(png.readUInt32BE(16), 1254);
+  assert.equal(png.readUInt32BE(20), 1254);
+});
+
 test('Rokor has two unmistakable walk frames in every direction', async () => {
   const atlas = JSON.parse(await readFile(new URL('rokor-walk.json', assetUrl), 'utf8'));
   await access(new URL(atlas.image, assetUrl));
